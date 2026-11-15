@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sgn\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 15:37+0000\n"
+"POT-Creation-Date: 2026-11-15 14:24+0000\n"
 "PO-Revision-Date: 2026-11-14 00:00+0000\n"
 "Last-Translator: \n"
 "Language-Team: Ukrainian\n"
@@ -2257,6 +2257,7 @@ msgstr "Таблиця аудиту"
 #: mason/breeders_toolbox/seedlot_maintenance/record.mas
 #: mason/breeders_toolbox/seedlot_maintenance/tools/split_seedlot.mas
 #: mason/breeders_toolbox/trial/trial_audit.mas mason/stock/audit.mas
+#: mason/stock/index.mas
 msgid "Timestamp"
 msgstr "Дата й час"
 
@@ -2676,6 +2677,7 @@ msgstr "Зразки"
 #: mason/about/sgn/status.mas mason/brapiclient/germplasm_search.mas
 #: mason/brapiclient/markerprofile_search.mas
 #: mason/brapiclient/studies_search.mas
+#: mason/breeders_toolbox/breeder_search_page.mas
 #: mason/breeders_toolbox/crossing_experiment_tree.mas
 #: mason/breeders_toolbox/genotyping_data_project/genotyping_project_tree.mas
 #: mason/breeders_toolbox/genotyping_protocol/markers.mas
@@ -2741,7 +2743,8 @@ msgstr "Останнє додавання"
 msgid "Phenotype Data"
 msgstr "Фенотипові дані"
 
-#: mason/about/sgn/status.mas mason/site/toolbar/search_menu.mas
+#: mason/about/sgn/status.mas mason/search/autohandler
+#: mason/site/toolbar/search_menu.mas
 msgid "Genotyping Protocols"
 msgstr "Протоколи генотипування"
 
@@ -3857,6 +3860,7 @@ msgstr "Назва моделі"
 
 #: mason/analyses/model_deletion.mas
 #: mason/breeders_toolbox/breeder_search_page.mas
+#: mason/breeders_toolbox/breeding_programs.mas
 #: mason/breeders_toolbox/cross/crossing_experiment_deletion.mas
 #: mason/breeders_toolbox/cross/index.mas mason/breeders_toolbox/file_list.mas
 #: mason/breeders_toolbox/genotyping_data_project/genotyping_project_deletion.mas
@@ -4785,7 +4789,7 @@ msgstr ""
 msgid "Download Barcodes"
 msgstr "Вивантажити штрихкоди"
 
-#: mason/barcode/index.mas
+#: mason/barcode/index.mas mason/breeders_toolbox/breeder_search_page.mas
 #: mason/breeders_toolbox/cross/edit_crossingtrial_details_dialog.mas
 #: mason/breeders_toolbox/trial/edit_trial_details_dialog.mas
 #: mason/cview/map/overlay_form.mas mason/ontology/compose_trait.mas
@@ -5308,6 +5312,7 @@ msgid "Germplasm Search"
 msgstr "Пошук генетичного матеріалу"
 
 #: mason/brapiclient/germplasm_search.mas
+#: mason/breeders_toolbox/breeder_search_page.mas
 msgid "Exact"
 msgstr "Точний збіг"
 
@@ -5608,7 +5613,8 @@ msgstr "Показати типи досліджень"
 #: mason/breeders_toolbox/trial/genotype_comparison_workflow.mas
 #: mason/breeders_toolbox/trial/numerical_derivatives_row_and_column_workflow.mas
 #: mason/breeders_toolbox/trial/time_series_accessions_workflow.mas
-#: mason/phenotypes/submission_guide.mas mason/site/toolbar/search_menu.mas
+#: mason/phenotypes/submission_guide.mas mason/search/autohandler
+#: mason/site/toolbar/search_menu.mas
 msgid "Traits"
 msgstr "Ознаки"
 
@@ -5667,6 +5673,7 @@ msgid "No Selection"
 msgstr "Нічого не вибрано"
 
 #: mason/breeders_toolbox/accessions/find_trials_by_accessions.mas
+#: mason/breeders_toolbox/breeder_search_page.mas
 #: mason/breeders_toolbox/manage_drone_imagery.mas
 #: mason/breeders_toolbox/trial/phenotype_summary.mas
 #: mason/ontology/compose_trait.mas mason/ontology/compose_treatment.mas
@@ -6988,6 +6995,64 @@ msgid "Update Wizard"
 msgstr "Оновити майстер"
 
 #: mason/breeders_toolbox/breeder_search_page.mas
+msgid "Select Column Type"
+msgstr "Виберіть тип стовпця"
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+#: mason/search/markers/search.mas
+#: mason/tools/sequence_metadata/query_sequence_metadata.mas
+msgid "Contains"
+msgstr "Містить"
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+msgid "Match"
+msgstr "Збіг"
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+msgid "ANY"
+msgstr "БУДЬ-ЯКИЙ"
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+msgid "MIN"
+msgstr "МІНІМУМ"
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+msgid "ALL"
+msgstr "УСІ"
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+msgid "Add to List..."
+msgstr "Додати до списку..."
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+#: mason/breeders_toolbox/cross/seedlots_from_crossingtrial.mas
+#: mason/breeders_toolbox/manage_upload.mas
+#: mason/breeders_toolbox/seedlot_maintenance/table.mas
+#: mason/breeders_toolbox/trial/greenhouse_add_additional_accessions_dialog.mas
+#: mason/chado/cvtermprops.mas
+#: mason/collection/add_files_to_collection_modal.mas
+#: mason/order/add_catalog_item_dialog.mas
+#: mason/order/add_catalog_using_list_dialog.mas
+#: mason/propagation/add_propagation_group_id_dialog.mas
+#: mason/propagation/add_propagation_id_dialog.mas mason/search/stocks.mas
+#: mason/search/vectors.mas mason/tools/label_designer/design_label.mas
+#: mason/tools/label_designer/label_designer_modals.mas
+#: mason/tools/sequence_metadata/query_sequence_metadata.mas
+#: mason/tools/vectorviewer.mas
+msgid "Add"
+msgstr "Додати"
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+msgid "Create New List..."
+msgstr "Створити новий список..."
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+#: mason/breeders_toolbox/create_seedlots_from_trial_dialogs.mas
+#: mason/collection/create_collection_modal.mas mason/tools/boxplotter.mas
+msgid "Create"
+msgstr "Створити"
+
+#: mason/breeders_toolbox/breeder_search_page.mas
 msgid "Load Dataset"
 msgstr "Завантажити набір даних"
 
@@ -7002,12 +7067,6 @@ msgstr "Зробити загальнодоступним"
 #: mason/breeders_toolbox/breeder_search_page.mas
 msgid "Create New Dataset"
 msgstr "Створити новий набір даних"
-
-#: mason/breeders_toolbox/breeder_search_page.mas
-#: mason/breeders_toolbox/create_seedlots_from_trial_dialogs.mas
-#: mason/collection/create_collection_modal.mas mason/tools/boxplotter.mas
-msgid "Create"
-msgstr "Створити"
 
 #: mason/breeders_toolbox/breeder_search_page.mas
 msgid "Related Genotype Data"
@@ -7435,7 +7494,7 @@ msgstr "Вилучати визначені користувачем викид�
 
 #: mason/breeders_toolbox/breeder_search_page.mas
 #: mason/breeders_toolbox/folder/folder.mas
-#: mason/breeders_toolbox/trialtreefolders.mas
+#: mason/breeders_toolbox/trialtreefolders.mas mason/stock/index.mas
 msgid "Download Phenotypes"
 msgstr "Вивантажити фенотипи"
 
@@ -7553,6 +7612,32 @@ msgstr "Перегляд зведення фенотипів і гістогра
 #: mason/breeders_toolbox/breeding_programs.mas
 msgid "Manage Breeding Programs"
 msgstr "Керування селекційними програмами"
+
+#: mason/breeders_toolbox/breeding_programs.mas
+#: mason/breeders_toolbox/location_table.mas mason/dataset/index.mas
+#: mason/tools/vectorviewer.mas mason/transformation/transformation.mas
+#: mason/wiki/view.mas
+msgid "Edit"
+msgstr "Редагувати"
+
+#: mason/breeders_toolbox/breeding_programs.mas
+msgid "Info"
+msgstr "Відомості"
+
+#: mason/breeders_toolbox/breeding_programs.mas
+#: mason/breeders_toolbox/identifier_generation/list_identifier_generation.mas
+#: mason/breeders_toolbox/location_table.mas
+#: mason/breeders_toolbox/program/program_locations.mas
+#: mason/collection/collection.mas mason/collection/collection_details.mas
+#: mason/dataset/index.mas mason/image/display_image.mas
+#: mason/itag/list_release_files.mas mason/order/catalog.mas
+#: mason/order/catalog_item_details.mas mason/search/bulk.mas
+#: mason/search/features.mas mason/stock/related_stock.mas
+#: mason/stock/trials.mas
+#: mason/tools/sequence_metadata/api_sequence_metadata.mas
+#: mason/tools/vectorviewer.mas mason/vectorviewer/vectorviewer.mas
+msgid "Name"
+msgstr "Назва"
 
 #: mason/breeders_toolbox/breeding_programs.mas
 msgid "Add New Program"
@@ -9838,7 +9923,7 @@ msgstr "Батьківський зразок"
 
 #: mason/breeders_toolbox/cross/index.mas
 #: mason/pedigree/stock_pedigree_string.mas
-#: mason/search/cross/parent_search.mas
+#: mason/search/cross/parent_search.mas mason/stock/index.mas
 msgid "Parents"
 msgstr "Батьківські форми"
 
@@ -10269,23 +10354,6 @@ msgstr "Інформація про нащадків і назви сімей"
 #: mason/breeders_toolbox/cross/seedlots_from_crossingtrial.mas
 msgid "Add New Seedlot"
 msgstr "Додати нову партію насіння"
-
-#: mason/breeders_toolbox/cross/seedlots_from_crossingtrial.mas
-#: mason/breeders_toolbox/manage_upload.mas
-#: mason/breeders_toolbox/seedlot_maintenance/table.mas
-#: mason/breeders_toolbox/trial/greenhouse_add_additional_accessions_dialog.mas
-#: mason/chado/cvtermprops.mas
-#: mason/collection/add_files_to_collection_modal.mas
-#: mason/order/add_catalog_item_dialog.mas
-#: mason/order/add_catalog_using_list_dialog.mas
-#: mason/propagation/add_propagation_group_id_dialog.mas
-#: mason/propagation/add_propagation_id_dialog.mas mason/search/stocks.mas
-#: mason/search/vectors.mas mason/tools/label_designer/design_label.mas
-#: mason/tools/label_designer/label_designer_modals.mas
-#: mason/tools/sequence_metadata/query_sequence_metadata.mas
-#: mason/tools/vectorviewer.mas
-msgid "Add"
-msgstr "Додати"
 
 #: mason/breeders_toolbox/cross/seedlots_from_crossingtrial.mas
 #: mason/breeders_toolbox/program/program_seedlots.mas
@@ -14223,13 +14291,15 @@ msgstr "Досліди зі схрещування"
 #: mason/breeders_toolbox/manage_upload.mas
 #: mason/breeders_toolbox/program/program_project_section.mas
 #: mason/breeders_toolbox/tissue_samples/genotyping_trials.mas
-#: mason/site/toolbar/manage.mas mason/site/toolbar/search_menu.mas
+#: mason/search/autohandler mason/site/toolbar/manage.mas
+#: mason/site/toolbar/search_menu.mas
 msgid "Genotyping Plates"
 msgstr "Планшети для генотипування"
 
 #: mason/breeders_toolbox/folder/folder.mas
 #: mason/breeders_toolbox/genotyping_data_project/manage_genotyping_projects.mas
-#: mason/site/toolbar/manage.mas mason/site/toolbar/search_menu.mas
+#: mason/search/autohandler mason/site/toolbar/manage.mas
+#: mason/site/toolbar/search_menu.mas
 msgid "Genotyping Projects"
 msgstr "Проєкти генотипування"
 
@@ -15726,6 +15796,7 @@ msgstr ""
 #: mason/breeders_toolbox/genotyping_trials/detail.mas
 #: mason/help/workflow_guided/begin.mas
 #: mason/help/workflow_guided/seedlot_inventory_modal.mas
+#: mason/page/detail_page_3_col_section.mas
 msgid "Go"
 msgstr "Перейти"
 
@@ -16897,7 +16968,8 @@ msgstr ""
 
 #: mason/breeders_toolbox/home.mas mason/breeders_toolbox/manage_upload.mas
 #: mason/breeders_toolbox/program/program_project_section.mas
-#: mason/site/toolbar/manage.mas mason/site/toolbar/search_menu.mas
+#: mason/search/autohandler mason/site/toolbar/manage.mas
+#: mason/site/toolbar/search_menu.mas
 msgid "Field Trials"
 msgstr "Польові досліди"
 
@@ -16957,20 +17029,6 @@ msgstr "Вивантажити дані"
 msgid "Download phenotypic and genotypic data by trial, triat and location."
 msgstr ""
 "Вивантажуйте фенотипові та генотипові дані за дослідом, ознакою та місцем."
-
-#: mason/breeders_toolbox/identifier_generation/list_identifier_generation.mas
-#: mason/breeders_toolbox/location_table.mas
-#: mason/breeders_toolbox/program/program_locations.mas
-#: mason/collection/collection.mas mason/collection/collection_details.mas
-#: mason/dataset/index.mas mason/image/display_image.mas
-#: mason/itag/list_release_files.mas mason/order/catalog.mas
-#: mason/order/catalog_item_details.mas mason/search/bulk.mas
-#: mason/search/features.mas mason/stock/related_stock.mas
-#: mason/stock/trials.mas
-#: mason/tools/sequence_metadata/api_sequence_metadata.mas
-#: mason/tools/vectorviewer.mas mason/vectorviewer/vectorviewer.mas
-msgid "Name"
-msgstr "Назва"
 
 #: mason/breeders_toolbox/identifier_generation/list_identifier_generation.mas
 msgid "Prefix"
@@ -17476,12 +17534,6 @@ msgstr "Висота над рівнем моря(m)"
 #: mason/breeders_toolbox/program/program_locations.mas
 msgid "Nearest NOAA Station ID"
 msgstr "Ідентифікатор найближчої станції NOAA"
-
-#: mason/breeders_toolbox/location_table.mas mason/dataset/index.mas
-#: mason/tools/vectorviewer.mas mason/transformation/transformation.mas
-#: mason/wiki/view.mas
-msgid "Edit"
-msgstr "Редагувати"
 
 #: mason/breeders_toolbox/manage_accessions.mas
 msgid "Manage Accessions"
@@ -19627,10 +19679,11 @@ msgstr "колекція"
 msgid "Owner"
 msgstr "Власник"
 
-#: mason/breeders_toolbox/manage_images.mas
+#: mason/breeders_toolbox/manage_images.mas mason/breeders_toolbox/trial.mas
 #: mason/breeders_toolbox/upload_images.mas mason/organism/view_organism.mas
-#: mason/search/quick_search.mas mason/site/toolbar/manage.mas
-#: mason/site/toolbar/search_menu.mas
+#: mason/search/autohandler mason/search/quick_search.mas
+#: mason/site/toolbar/manage.mas mason/site/toolbar/search_menu.mas
+#: mason/stock/index.mas
 msgid "Images"
 msgstr "Зображення"
 
@@ -21480,6 +21533,7 @@ msgid "An error occurred trying the create the layout."
 msgstr "Сталася помилка під час створення схеми."
 
 #: mason/breeders_toolbox/sampling_trials/detail.mas
+#: mason/breeders_toolbox/trial.mas
 msgid "Download Layout"
 msgstr "Вивантажити схему"
 
@@ -21553,7 +21607,7 @@ msgid "Transactions Table"
 msgstr "Таблиця операцій"
 
 #: mason/breeders_toolbox/seedlot_details.mas
-#: mason/breeders_toolbox/seedlots.mas
+#: mason/breeders_toolbox/seedlots.mas mason/breeders_toolbox/trial.mas
 #: mason/breeders_toolbox/trial/trial_create_dialogs.mas
 #: mason/order/catalog.mas mason/tools/motifs_finder/index.mas
 #: mason/tracking_activities/activity_info_details.mas
@@ -22645,8 +22699,48 @@ msgid "Sampling Facility"
 msgstr "Установа відбору зразків"
 
 #: mason/breeders_toolbox/trial.mas
+#, perl-brace-format
+msgid "Trial detail for {trial}"
+msgstr "Відомості про дослід {trial}"
+
+#: mason/breeders_toolbox/trial.mas
+#: mason/breeders_toolbox/trial/edit_trial_details_dialog.mas
+msgid "Edit Trial Details"
+msgstr "Редагувати дані досліду"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Trial Details"
+msgstr "Відомості про дослід"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Trial Status"
+msgstr "Стан досліду"
+
+#: mason/breeders_toolbox/trial.mas
 msgid "View progress of this trial."
 msgstr "Перегляд перебігу цього досліду."
+
+#: mason/breeders_toolbox/trial.mas
+msgid ""
+"Generate barcode labels for plots or plants or family names in this trial."
+msgstr ""
+"Створити етикетки зі штрихкодами для ділянок, рослин або назв родин у цьому "
+"досліді."
+
+#: mason/breeders_toolbox/trial.mas
+msgid ""
+"Generate barcode labels for plots or plants or cross unique ids in this "
+"trial."
+msgstr ""
+"Створити етикетки зі штрихкодами для ділянок, рослин або унікальних "
+"ідентифікаторів схрещувань у цьому досліді."
+
+#: mason/breeders_toolbox/trial.mas
+msgid ""
+"Generate barcode labels for plots or plants or accessions in this trial."
+msgstr ""
+"Створити етикетки зі штрихкодами для ділянок, рослин або зразків у цьому "
+"досліді."
 
 #: mason/breeders_toolbox/trial.mas
 msgid "Directly record phenotypes to database for this trial."
@@ -22744,10 +22838,74 @@ msgstr "Виконання просторового аналізу"
 
 #: mason/breeders_toolbox/trial.mas
 msgid ""
+"View and edit the spatial layout of the experiment. Also view a heatmap for "
+"phenotyped traits."
+msgstr ""
+"Перегляд і редагування просторової схеми досліду та теплової карти виміряних "
+"ознак."
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Delete Spatial Layout"
+msgstr "Видалити просторову схему"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Download Spatial Layout"
+msgstr "Вивантажити просторову схему"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Edit Field Layout"
+msgstr "Редагувати схему поля"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Edit Geo Field Layout"
+msgstr "Редагувати географічну схему поля"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "This experiment has spatial layout info uploaded!"
+msgstr "Для цього досліду завантажено відомості про просторову схему!"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Upload Spatial Layout"
+msgstr "Завантажити просторову схему"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "This experiment does not have spatial layout info!"
+msgstr "Цей дослід не має відомостей про просторову схему!"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Add Treatment"
+msgstr "Додати обробку"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Update Experimental Design Type"
+msgstr "Оновити тип схеми досліду"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Upload GPS Coordinates"
+msgstr "Завантажити координати GPS"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Upload Seedlots Planted In Trial"
+msgstr "Завантажити партії насіння, висіяні в досліді"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Field Layout Tools and Phenotype Heatmap"
+msgstr "Засоби роботи зі схемою поля та теплова карта фенотипів"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Experimental Design"
+msgstr "Схема досліду"
+
+#: mason/breeders_toolbox/trial.mas
+msgid ""
 "View and add experimental design information. Add plant entries and tissue "
 "sample entries."
 msgstr ""
 "Перегляд і додавання відомостей про схему досліду, рослин та зразків тканин."
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Compute New Phenotypes"
+msgstr "Обчислення нових фенотипів"
 
 #: mason/breeders_toolbox/trial.mas
 msgid ""
@@ -22755,16 +22913,36 @@ msgid ""
 msgstr "Обчислення похідних ознак або фенотипів ділянок за фенотипами рослин."
 
 #: mason/breeders_toolbox/trial.mas
+msgid "Phenotype Raw Data"
+msgstr "Первинні фенотипові дані"
+
+#: mason/breeders_toolbox/trial.mas
 msgid "View phenotyping raw data."
 msgstr "Перегляд первинних даних фенотипування."
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Repetitive Measurements"
+msgstr "Повторні вимірювання"
 
 #: mason/breeders_toolbox/trial.mas
 msgid "View a plot by repetitive measurements level"
 msgstr "Перегляд ділянки на рівні повторних вимірювань"
 
 #: mason/breeders_toolbox/trial.mas
+msgid "Download Trial Data"
+msgstr "Вивантажити дані досліду"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Phenotype Summary Statistics"
+msgstr "Зведена статистика фенотипів"
+
+#: mason/breeders_toolbox/trial.mas
 msgid "View and download uploaded phenotype data."
 msgstr "Перегляд і вивантаження завантажених фенотипових даних."
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Analysis Tools"
+msgstr "Інструменти аналізу"
 
 #: mason/breeders_toolbox/trial.mas
 msgid ""
@@ -22773,6 +22951,14 @@ msgid ""
 msgstr ""
 "Кореляційний аналіз, дисперсійний аналіз (anova), структура популяції (PCA) "
 "або кластеризація. Також доступний HIDAP, якщо його ввімкнено на сайті."
+
+#: mason/breeders_toolbox/trial.mas
+msgid "NIRS Data"
+msgstr "Дані NIRS"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Upload NIRS"
+msgstr "Завантажити NIRS"
 
 #: mason/breeders_toolbox/trial.mas
 msgid "View and plot NIRS data for this trial."
@@ -22786,6 +22972,10 @@ msgstr ""
 "Збирання фенотипових даних за допомогою Excel або Android Fieldbook. Також "
 "можна завантажити додаткові файли цього досліду."
 
+#: mason/breeders_toolbox/trial.mas mason/stock/index.mas
+msgid "Upload Data Files"
+msgstr "Завантаження файлів даних"
+
 #: mason/breeders_toolbox/trial.mas
 msgid ""
 "View rainfall, temperature, light intensity and other weather data for this "
@@ -22794,16 +22984,45 @@ msgstr ""
 "Перегляд опадів, температури, освітленості та інших метеоданих цього місця."
 
 #: mason/breeders_toolbox/trial.mas
+msgid "Weather Data"
+msgstr "Метеодані"
+
+#: mason/breeders_toolbox/trial.mas
+#: mason/breeders_toolbox/trial/trial_soil_data.mas
+msgid "Soil Data"
+msgstr "Дані ґрунту"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Upload Soil Data"
+msgstr "Завантажити дані ґрунту"
+
+#: mason/breeders_toolbox/trial.mas
 msgid "View and upload soil data for this trial."
 msgstr "Перегляд і завантаження даних ґрунту для цього досліду."
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Add New Image"
+msgstr "Додати нове зображення"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Download Images"
+msgstr "Вивантажити зображення"
 
 #: mason/breeders_toolbox/trial.mas
 msgid "View images of this trial."
 msgstr "Перегляд зображень цього досліду."
 
 #: mason/breeders_toolbox/trial.mas
+msgid "JBrowse Genome Alignments For this Experiment"
+msgstr "Вирівнювання геномів у JBrowse для цього досліду"
+
+#: mason/breeders_toolbox/trial.mas
 msgid "View JBrowse alignments for accessions in this trial."
 msgstr "Перегляд вирівнювань JBrowse для зразків цього досліду."
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Experiment Linkage"
+msgstr "Зв’язки досліду"
 
 #: mason/breeders_toolbox/trial.mas
 msgid ""
@@ -22813,15 +23032,31 @@ msgstr ""
 "Перегляд інших дослідів, схрещувань і планшетів генотипування, пов’язаних із "
 "цим дослідом."
 
+#: mason/breeders_toolbox/trial.mas mason/stock/index.mas
+msgid "Audit Table"
+msgstr "Таблиця аудиту"
+
 #: mason/breeders_toolbox/trial.mas
 msgid "Track audit information linked to this experiment."
 msgstr "Відстеження відомостей аудиту, пов’язаних із цим дослідом."
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Delete Experiment Data"
+msgstr "Видалення даних досліду"
 
 #: mason/breeders_toolbox/trial.mas
 msgid ""
 "Delete phenotypes, field layout, and/or the entire experiment from the "
 "database."
 msgstr "Видалення фенотипів, схеми поля та/або всього досліду з бази даних."
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Add/edit data agreement"
+msgstr "Додати або змінити угоду щодо даних"
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Data Agreement License"
+msgstr "Ліцензія угоди щодо даних"
 
 #: mason/breeders_toolbox/trial.mas
 msgid "Do you really want to remove this trial from the breeding program?"
@@ -23618,7 +23853,7 @@ msgstr "Записи зразків тканин"
 msgid "Summary of Stock Entries"
 msgstr "Зведення матеріалів у досліді"
 
-#: mason/breeders_toolbox/trial/design_section.mas
+#: mason/breeders_toolbox/trial/design_section.mas mason/search/autohandler
 #: mason/site/toolbar/search_menu.mas
 msgid "Treatments"
 msgstr "Обробки"
@@ -24210,10 +24445,6 @@ msgstr "P-значення Морана після просторової кор
 #: mason/breeders_toolbox/trial/edit_fieldMap.mas
 msgid "An error occurred replacing stock"
 msgstr "Сталася помилка під час заміни матеріалу"
-
-#: mason/breeders_toolbox/trial/edit_trial_details_dialog.mas
-msgid "Edit Trial Details"
-msgstr "Редагувати дані досліду"
 
 #: mason/breeders_toolbox/trial/edit_trial_details_dialog.mas
 #: mason/breeders_toolbox/trial/trial_create_dialogs.mas
@@ -26763,10 +26994,6 @@ msgid "Type of Sampling"
 msgstr "Тип відбору проб"
 
 #: mason/breeders_toolbox/trial/trial_soil_data.mas
-msgid "Soil Data"
-msgstr "Дані ґрунту"
-
-#: mason/breeders_toolbox/trial/trial_soil_data.mas
 msgid ""
 "Are you sure you want to delete this soil data id. The deletion cannot be "
 "undone."
@@ -28679,7 +28906,7 @@ msgstr "Редагувати синоніми"
 msgid "New synonym"
 msgstr "Новий синонім"
 
-#: mason/chado/cvterm.mas
+#: mason/chado/cvterm.mas mason/stock/index.mas
 msgid "Add Synonym"
 msgstr "Додати синонім"
 
@@ -35909,6 +36136,7 @@ msgid "Category"
 msgstr "Категорія"
 
 #: mason/order/catalog.mas mason/order/catalog_item_details.mas
+#: mason/stock/index.mas
 msgid "Additional Info"
 msgstr "Додаткова інформація"
 
@@ -36251,7 +36479,7 @@ msgstr "Надіслати замовлення до"
 msgid "Status"
 msgstr "Стан"
 
-#: mason/order/order_details.mas mason/order/stocks.mas
+#: mason/order/order_details.mas mason/order/stocks.mas mason/stock/index.mas
 msgid "Comments"
 msgstr "Коментарі"
 
@@ -36453,6 +36681,14 @@ msgstr "Видалити модель"
 #: mason/page/detail_page_2_col_section.mas
 msgid "No section specified! Main content goes here!"
 msgstr "Розділ не вказано! Тут буде основний вміст!"
+
+#: mason/page/detail_page_3_col_section.mas
+msgid "Label Designer (Recommended)"
+msgstr "Дизайнер етикеток (рекомендовано)"
+
+#: mason/page/detail_page_3_col_section.mas
+msgid "Legacy Barcode Generator"
+msgstr "Попередній генератор штрихкодів"
 
 #: mason/page/form.mas
 msgid "[loading edit links...]"
@@ -38636,6 +38872,27 @@ msgstr "{link}FAQ{end_link} - поширені запитання користу
 msgid "Gene annotation and families"
 msgstr "Анотації та родини генів"
 
+#: mason/search/autohandler mason/site/toolbar/search_menu.mas
+msgid "Wizard"
+msgstr "Майстер пошуку"
+
+#: mason/search/autohandler
+msgid "Accessions and plots"
+msgstr "Зразки та ділянки"
+
+#: mason/search/autohandler mason/site/toolbar/search_menu.mas
+msgid "Organisms"
+msgstr "Організми"
+
+#: mason/search/autohandler mason/site/toolbar/search_menu.mas
+msgid "Progenies, Parents, Crosses"
+msgstr "Потомства, батьківські форми, схрещування"
+
+#: mason/search/autohandler mason/secretom/index.mas
+#: mason/site/toolbar/search_menu.mas
+msgid "People"
+msgstr "Люди"
+
 #: mason/search/bulk.mas mason/site/toolbar/search_menu.mas
 msgid "Bulk Search"
 msgstr "Масовий пошук"
@@ -39125,11 +39382,6 @@ msgstr "Пошук маркерів"
 #: mason/search/markers/search.mas
 msgid "Exactly"
 msgstr "Точний збіг"
-
-#: mason/search/markers/search.mas
-#: mason/tools/sequence_metadata/query_sequence_metadata.mas
-msgid "Contains"
-msgstr "Містить"
 
 #: mason/search/markers/search.mas
 msgid "Starts With"
@@ -41016,10 +41268,6 @@ msgstr "Також доступні {link}стажування{end_link}."
 msgid "Education, Training, and Outreach"
 msgstr "Освіта, навчання та популяризація науки"
 
-#: mason/secretom/index.mas mason/site/toolbar/search_menu.mas
-msgid "People"
-msgstr "Люди"
-
 #: mason/secretom/index.mas
 #, perl-brace-format
 msgid ""
@@ -42359,20 +42607,8 @@ msgid "Advanced"
 msgstr "Розширений пошук"
 
 #: mason/site/toolbar/search_menu.mas
-msgid "Wizard"
-msgstr "Майстер пошуку"
-
-#: mason/site/toolbar/search_menu.mas
 msgid "Accessions and Plots"
 msgstr "Зразки та ділянки"
-
-#: mason/site/toolbar/search_menu.mas
-msgid "Organisms"
-msgstr "Організми"
-
-#: mason/site/toolbar/search_menu.mas
-msgid "Progenies, Parents, Crosses"
-msgstr "Потомства, батьківські форми, схрещування"
 
 #: mason/site/toolbar/search_menu.mas
 msgid "Accessions Using Genotypes"
@@ -43021,6 +43257,26 @@ msgid "Unselect all traits"
 msgstr "Зняти вибір усіх ознак"
 
 #: mason/stock/index.mas
+msgid "Editor"
+msgstr "Редактор"
+
+#: mason/stock/index.mas
+msgid "Modification Note"
+msgstr "Примітка про зміну"
+
+#: mason/stock/index.mas
+msgid "Obsolete Note"
+msgstr "Примітка про застарілість"
+
+#: mason/stock/index.mas
+msgid "Download All Phenotypes"
+msgstr "Вивантажити всі фенотипові дані"
+
+#: mason/stock/index.mas
+msgid "Show QR Code"
+msgstr "Показати QR-код"
+
+#: mason/stock/index.mas
 msgid "No accession image to display"
 msgstr "Немає зображення зразка для показу"
 
@@ -43028,13 +43284,29 @@ msgstr "Немає зображення зразка для показу"
 msgid "Released variety name"
 msgstr "Назва випущеного сорту"
 
+#: mason/stock/index.mas
+msgid "Back to stock search"
+msgstr "Повернутися до пошуку матеріалів"
+
+#: mason/stock/index.mas
+msgid "New QTL population"
+msgstr "Нова популяція QTL"
+
 #: mason/stock/index.mas mason/stock/new_stock.mas
 msgid "Stock details"
 msgstr "Відомості про матеріал"
 
+#: mason/stock/index.mas mason/tools/genefamily/search.mas
+msgid "Members"
+msgstr "Члени"
+
 #: mason/stock/index.mas
 msgid "View members in this population ."
 msgstr "Переглянути членів цієї популяції."
+
+#: mason/stock/index.mas
+msgid "Seedlot Info"
+msgstr "Інформація про партії насіння"
 
 #: mason/stock/index.mas
 msgid "View seedlot information of each member in this population ."
@@ -43042,8 +43314,20 @@ msgstr ""
 "Переглянути інформацію про партії насіння кожного члена цієї популяції."
 
 #: mason/stock/index.mas
+msgid "Add Additional Info"
+msgstr "Додати додаткову інформацію"
+
+#: mason/stock/index.mas
+msgid "Experiment Usage"
+msgstr "Використання в дослідах"
+
+#: mason/stock/index.mas
 msgid "View experiments that this stock has been used in."
 msgstr "Переглянути експерименти, у яких використано цей матеріал."
+
+#: mason/stock/index.mas
+msgid "Related Stocks"
+msgstr "Пов’язані матеріали"
 
 #: mason/stock/index.mas
 msgid ""
@@ -43054,8 +43338,28 @@ msgstr ""
 "матеріалом."
 
 #: mason/stock/index.mas
+msgid "Direct plot phenotyping"
+msgstr "Безпосереднє фенотипування ділянки"
+
+#: mason/stock/index.mas
+msgid "Traits Assayed"
+msgstr "Виміряні ознаки"
+
+#: mason/stock/index.mas
 msgid "View and download phenotypic data for this stock."
 msgstr "Переглянути та вивантажити фенотипові дані цього матеріалу."
+
+#: mason/stock/index.mas
+msgid "Add Family Members"
+msgstr "Додати членів сім’ї"
+
+#: mason/stock/index.mas
+msgid "Crosses in this family"
+msgstr "Схрещування в цій сім’ї"
+
+#: mason/stock/index.mas
+msgid "Progenies"
+msgstr "Потомство"
 
 #: mason/stock/index.mas
 msgid "Progenies delived from this family"
@@ -43069,13 +43373,29 @@ msgstr ""
 "Переглянути та редагувати додаткові властивості, зокрема синоніми, "
 "редакторів і всі типи властивостей."
 
+#: mason/stock/index.mas
+msgid "Transgenic Line Details"
+msgstr "Відомості про трансгенну лінію"
+
+#: mason/stock/index.mas
+msgid "Upload qPCR Data"
+msgstr "Завантажити дані qPCR"
+
 #: mason/stock/index.mas mason/transformation/transformation.mas
 msgid "View number of transgene insertions and qPCR data."
 msgstr "Переглянути кількість вставок трансгену та дані qPCR."
 
+#: mason/stock/index.mas
+msgid "Obsoleted Transgenic Lines"
+msgstr "Застарілі трансгенні лінії"
+
 #: mason/stock/index.mas mason/transformation/transformation.mas
 msgid "View obsoleted accessions (transgenic lines) and metadata."
 msgstr "Переглянути застарілі зразки (трансгенні лінії) та метадані."
+
+#: mason/stock/index.mas
+msgid "Transformation and Analyses"
+msgstr "Трансформація та аналізи"
 
 #: mason/stock/index.mas
 msgid ""
@@ -43086,9 +43406,33 @@ msgstr ""
 "трансгенні лінії."
 
 #: mason/stock/index.mas
+msgid "Add sequencing info"
+msgstr "Додати інформацію про секвенування"
+
+#: mason/stock/index.mas
+msgid "Sequencing Status"
+msgstr "Стан секвенування"
+
+#: mason/stock/index.mas
 msgid "View and edit sequencing status info for this stock."
 msgstr ""
 "Переглянути та редагувати інформацію про стан секвенування цього матеріалу."
+
+#: mason/stock/index.mas
+msgid "Genotype Marker Data"
+msgstr "Дані генотипових маркерів"
+
+#: mason/stock/index.mas
+msgid "Add parent"
+msgstr "Додати батьківську форму"
+
+#: mason/stock/index.mas
+msgid "Remove parent"
+msgstr "Вилучити батьківську форму"
+
+#: mason/stock/index.mas
+msgid "Pedigree"
+msgstr "Родовід"
 
 #: mason/stock/index.mas
 msgid "View and edit pedigree information."
@@ -43112,8 +43456,16 @@ msgid "Upload any additional files for this Accession."
 msgstr "Завантажити будь-які додаткові файли для цього зразка."
 
 #: mason/stock/index.mas
+msgid "Literature Annotation"
+msgstr "Анотації літератури"
+
+#: mason/stock/index.mas
 msgid "View annotations for this stock found in literatur and ontologies."
 msgstr "Переглянути анотації цього матеріалу з літератури й онтологій."
+
+#: mason/stock/index.mas
+msgid "JBrowse Genome Alignments"
+msgstr "Вирівнювання геному в JBrowse"
 
 #: mason/stock/index.mas
 msgid "View JBrowse tracks for this stock."
@@ -43128,8 +43480,16 @@ msgid "Track audit information for this stock."
 msgstr "Відстежити інформацію аудиту цього матеріалу."
 
 #: mason/stock/index.mas
+msgid "Delete This Stock"
+msgstr "Видалити цей матеріал"
+
+#: mason/stock/index.mas
 msgid "Delete this population."
 msgstr "Видалити цю популяцію."
+
+#: mason/stock/index.mas
+msgid "Remove Cross members or Delete this Family"
+msgstr "Вилучити членів схрещування або видалити цю сім’ю"
 
 #: mason/stock/index.mas
 msgid "Navigator"
@@ -43154,6 +43514,10 @@ msgstr "Фенотипи членів"
 #: mason/stock/index.mas
 msgid "Std dev"
 msgstr "Станд. відх."
+
+#: mason/stock/index.mas
+msgid "Hide QR Code"
+msgstr "Приховати QR-код"
 
 #: mason/stock/new_stock.mas
 msgid "Create a New Stock"
@@ -44293,10 +44657,6 @@ msgstr "Дерева"
 #: mason/tools/genefamily/search.mas
 msgid "Member Count"
 msgstr "Кількість представників"
-
-#: mason/tools/genefamily/search.mas
-msgid "Members"
-msgstr "Члени"
 
 #: mason/tools/genefamily/sequence.mas
 msgid "Sequence Details"
@@ -51411,6 +51771,76 @@ msgid "An error occurred. Cannot create new list right now."
 msgstr "Сталася помилка. Зараз неможливо створити новий список."
 
 #: js/source/legacy/CXGN/List.js
+msgid "Create New List. Type New List Name Here"
+msgstr "Створити список. Введіть його назву тут"
+
+#: js/source/legacy/CXGN/List.js
+msgid "Create New List:"
+msgstr "Створити новий список:"
+
+#: js/source/legacy/CXGN/List.js
+msgid "New List"
+msgstr "Новий список"
+
+#: js/source/legacy/CXGN/List.js
+msgid "Description For New List"
+msgstr "Опис нового списку"
+
+#: js/source/legacy/CXGN/List.js
+msgid "Filter Lists by Type"
+msgstr "Фільтрувати списки за типом"
+
+#: js/source/legacy/CXGN/List.js
+msgid "Any"
+msgstr "Будь-який"
+
+#: js/source/legacy/CXGN/List.js
+msgid "Include Autocreated Lists"
+msgstr "Включити автоматично створені списки"
+
+#: js/source/legacy/CXGN/List.js
+msgid "Date Created"
+msgstr "Дата створення"
+
+#: js/source/legacy/CXGN/List.js
+msgid "Date Modified"
+msgstr "Дата зміни"
+
+#: js/source/legacy/CXGN/List.js
+msgid "Group"
+msgstr "Група"
+
+#: js/source/legacy/CXGN/List.js
+msgid "Share"
+msgstr "Спільний доступ"
+
+#: js/source/legacy/CXGN/List.js
+msgid "Modify Selected Lists:"
+msgstr "Змінити вибрані списки:"
+
+#: js/source/legacy/CXGN/List.js
+msgid "Compare Selected Lists"
+msgstr "Порівняти вибрані списки"
+
+#: js/source/legacy/CXGN/List.js
+msgid "Combine List Items From Selected Lists to a New List:"
+msgstr "Об’єднати елементи вибраних списків у новий список:"
+
+#: js/source/legacy/CXGN/List.js
+msgid ""
+"Select 2 or more lists in the {bold}Group{end_bold} column to modify or "
+"combine them"
+msgstr "Виберіть 2 або більше списків у стовпці {bold}Група{end_bold}, щоб змінити або об’єднати їх"
+
+#: js/source/legacy/CXGN/List.js
+msgid "Copy To Your Lists"
+msgstr "Копіювати до своїх списків"
+
+#: js/source/legacy/CXGN/List.js
+msgid "Copy to Your Lists"
+msgstr "Копіювати до своїх списків"
+
+#: js/source/legacy/CXGN/List.js
 msgid "Item names copied"
 msgstr "Назви елементів скопійовано"
 
@@ -51628,6 +52058,31 @@ msgstr "Перша"
 #: js/source/legacy/CXGN/TableLanguage.js
 msgid "Last"
 msgstr "Остання"
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Copy"
+msgstr "Копіювати"
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Print"
+msgstr "Друк"
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Column visibility"
+msgstr "Видимість стовпців"
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Copy to clipboard"
+msgstr "Копіювання до буфера обміну"
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Copied one row to clipboard"
+msgstr "Скопійовано один рядок до буфера обміну"
+
+#: js/source/legacy/CXGN/TableLanguage.js
+#, javascript-format
+msgid "Copied %d rows to clipboard"
+msgstr "Скопійовано рядків до буфера обміну: %d"
 
 #: js/source/legacy/CXGN/Transformation.js
 msgid ""
@@ -53032,9 +53487,3 @@ msgstr "немає параметрів для зміни"
 
 #~ msgid "View the tracks for this accession in JBrowse"
 #~ msgstr "Переглянути треки цього зразка в JBrowse"
-
-#~ msgid "Hide QR Code"
-#~ msgstr "Приховати QR-код"
-
-#~ msgid "Show QR Code"
-#~ msgstr "Показати QR-код"

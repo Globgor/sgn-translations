@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sgn\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 15:37+0000\n"
+"POT-Creation-Date: 2026-11-15 14:24+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2088,6 +2088,7 @@ msgstr ""
 #: mason/breeders_toolbox/seedlot_maintenance/record.mas
 #: mason/breeders_toolbox/seedlot_maintenance/tools/split_seedlot.mas
 #: mason/breeders_toolbox/trial/trial_audit.mas mason/stock/audit.mas
+#: mason/stock/index.mas
 msgid "Timestamp"
 msgstr ""
 
@@ -2452,6 +2453,7 @@ msgstr ""
 #: mason/about/sgn/status.mas mason/brapiclient/germplasm_search.mas
 #: mason/brapiclient/markerprofile_search.mas
 #: mason/brapiclient/studies_search.mas
+#: mason/breeders_toolbox/breeder_search_page.mas
 #: mason/breeders_toolbox/crossing_experiment_tree.mas
 #: mason/breeders_toolbox/genotyping_data_project/genotyping_project_tree.mas
 #: mason/breeders_toolbox/genotyping_protocol/markers.mas
@@ -2517,7 +2519,8 @@ msgstr ""
 msgid "Phenotype Data"
 msgstr ""
 
-#: mason/about/sgn/status.mas mason/site/toolbar/search_menu.mas
+#: mason/about/sgn/status.mas mason/search/autohandler
+#: mason/site/toolbar/search_menu.mas
 msgid "Genotyping Protocols"
 msgstr ""
 
@@ -3592,6 +3595,7 @@ msgstr ""
 
 #: mason/analyses/model_deletion.mas
 #: mason/breeders_toolbox/breeder_search_page.mas
+#: mason/breeders_toolbox/breeding_programs.mas
 #: mason/breeders_toolbox/cross/crossing_experiment_deletion.mas
 #: mason/breeders_toolbox/cross/index.mas mason/breeders_toolbox/file_list.mas
 #: mason/breeders_toolbox/genotyping_data_project/genotyping_project_deletion.mas
@@ -4491,7 +4495,7 @@ msgstr ""
 msgid "Download Barcodes"
 msgstr ""
 
-#: mason/barcode/index.mas
+#: mason/barcode/index.mas mason/breeders_toolbox/breeder_search_page.mas
 #: mason/breeders_toolbox/cross/edit_crossingtrial_details_dialog.mas
 #: mason/breeders_toolbox/trial/edit_trial_details_dialog.mas
 #: mason/cview/map/overlay_form.mas mason/ontology/compose_trait.mas
@@ -4996,6 +5000,7 @@ msgid "Germplasm Search"
 msgstr ""
 
 #: mason/brapiclient/germplasm_search.mas
+#: mason/breeders_toolbox/breeder_search_page.mas
 msgid "Exact"
 msgstr ""
 
@@ -5295,7 +5300,8 @@ msgstr ""
 #: mason/breeders_toolbox/trial/genotype_comparison_workflow.mas
 #: mason/breeders_toolbox/trial/numerical_derivatives_row_and_column_workflow.mas
 #: mason/breeders_toolbox/trial/time_series_accessions_workflow.mas
-#: mason/phenotypes/submission_guide.mas mason/site/toolbar/search_menu.mas
+#: mason/phenotypes/submission_guide.mas mason/search/autohandler
+#: mason/site/toolbar/search_menu.mas
 msgid "Traits"
 msgstr ""
 
@@ -5354,6 +5360,7 @@ msgid "No Selection"
 msgstr ""
 
 #: mason/breeders_toolbox/accessions/find_trials_by_accessions.mas
+#: mason/breeders_toolbox/breeder_search_page.mas
 #: mason/breeders_toolbox/manage_drone_imagery.mas
 #: mason/breeders_toolbox/trial/phenotype_summary.mas
 #: mason/ontology/compose_trait.mas mason/ontology/compose_treatment.mas
@@ -6614,6 +6621,64 @@ msgid "Update Wizard"
 msgstr ""
 
 #: mason/breeders_toolbox/breeder_search_page.mas
+msgid "Select Column Type"
+msgstr ""
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+#: mason/search/markers/search.mas
+#: mason/tools/sequence_metadata/query_sequence_metadata.mas
+msgid "Contains"
+msgstr ""
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+msgid "Match"
+msgstr ""
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+msgid "ANY"
+msgstr ""
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+msgid "MIN"
+msgstr ""
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+msgid "ALL"
+msgstr ""
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+msgid "Add to List..."
+msgstr ""
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+#: mason/breeders_toolbox/cross/seedlots_from_crossingtrial.mas
+#: mason/breeders_toolbox/manage_upload.mas
+#: mason/breeders_toolbox/seedlot_maintenance/table.mas
+#: mason/breeders_toolbox/trial/greenhouse_add_additional_accessions_dialog.mas
+#: mason/chado/cvtermprops.mas
+#: mason/collection/add_files_to_collection_modal.mas
+#: mason/order/add_catalog_item_dialog.mas
+#: mason/order/add_catalog_using_list_dialog.mas
+#: mason/propagation/add_propagation_group_id_dialog.mas
+#: mason/propagation/add_propagation_id_dialog.mas mason/search/stocks.mas
+#: mason/search/vectors.mas mason/tools/label_designer/design_label.mas
+#: mason/tools/label_designer/label_designer_modals.mas
+#: mason/tools/sequence_metadata/query_sequence_metadata.mas
+#: mason/tools/vectorviewer.mas
+msgid "Add"
+msgstr ""
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+msgid "Create New List..."
+msgstr ""
+
+#: mason/breeders_toolbox/breeder_search_page.mas
+#: mason/breeders_toolbox/create_seedlots_from_trial_dialogs.mas
+#: mason/collection/create_collection_modal.mas mason/tools/boxplotter.mas
+msgid "Create"
+msgstr ""
+
+#: mason/breeders_toolbox/breeder_search_page.mas
 msgid "Load Dataset"
 msgstr ""
 
@@ -6627,12 +6692,6 @@ msgstr ""
 
 #: mason/breeders_toolbox/breeder_search_page.mas
 msgid "Create New Dataset"
-msgstr ""
-
-#: mason/breeders_toolbox/breeder_search_page.mas
-#: mason/breeders_toolbox/create_seedlots_from_trial_dialogs.mas
-#: mason/collection/create_collection_modal.mas mason/tools/boxplotter.mas
-msgid "Create"
 msgstr ""
 
 #: mason/breeders_toolbox/breeder_search_page.mas
@@ -7024,7 +7083,7 @@ msgstr ""
 
 #: mason/breeders_toolbox/breeder_search_page.mas
 #: mason/breeders_toolbox/folder/folder.mas
-#: mason/breeders_toolbox/trialtreefolders.mas
+#: mason/breeders_toolbox/trialtreefolders.mas mason/stock/index.mas
 msgid "Download Phenotypes"
 msgstr ""
 
@@ -7128,6 +7187,32 @@ msgstr ""
 
 #: mason/breeders_toolbox/breeding_programs.mas
 msgid "Manage Breeding Programs"
+msgstr ""
+
+#: mason/breeders_toolbox/breeding_programs.mas
+#: mason/breeders_toolbox/location_table.mas mason/dataset/index.mas
+#: mason/tools/vectorviewer.mas mason/transformation/transformation.mas
+#: mason/wiki/view.mas
+msgid "Edit"
+msgstr ""
+
+#: mason/breeders_toolbox/breeding_programs.mas
+msgid "Info"
+msgstr ""
+
+#: mason/breeders_toolbox/breeding_programs.mas
+#: mason/breeders_toolbox/identifier_generation/list_identifier_generation.mas
+#: mason/breeders_toolbox/location_table.mas
+#: mason/breeders_toolbox/program/program_locations.mas
+#: mason/collection/collection.mas mason/collection/collection_details.mas
+#: mason/dataset/index.mas mason/image/display_image.mas
+#: mason/itag/list_release_files.mas mason/order/catalog.mas
+#: mason/order/catalog_item_details.mas mason/search/bulk.mas
+#: mason/search/features.mas mason/stock/related_stock.mas
+#: mason/stock/trials.mas
+#: mason/tools/sequence_metadata/api_sequence_metadata.mas
+#: mason/tools/vectorviewer.mas mason/vectorviewer/vectorviewer.mas
+msgid "Name"
 msgstr ""
 
 #: mason/breeders_toolbox/breeding_programs.mas
@@ -9272,7 +9357,7 @@ msgstr ""
 
 #: mason/breeders_toolbox/cross/index.mas
 #: mason/pedigree/stock_pedigree_string.mas
-#: mason/search/cross/parent_search.mas
+#: mason/search/cross/parent_search.mas mason/stock/index.mas
 msgid "Parents"
 msgstr ""
 
@@ -9683,23 +9768,6 @@ msgstr ""
 
 #: mason/breeders_toolbox/cross/seedlots_from_crossingtrial.mas
 msgid "Add New Seedlot"
-msgstr ""
-
-#: mason/breeders_toolbox/cross/seedlots_from_crossingtrial.mas
-#: mason/breeders_toolbox/manage_upload.mas
-#: mason/breeders_toolbox/seedlot_maintenance/table.mas
-#: mason/breeders_toolbox/trial/greenhouse_add_additional_accessions_dialog.mas
-#: mason/chado/cvtermprops.mas
-#: mason/collection/add_files_to_collection_modal.mas
-#: mason/order/add_catalog_item_dialog.mas
-#: mason/order/add_catalog_using_list_dialog.mas
-#: mason/propagation/add_propagation_group_id_dialog.mas
-#: mason/propagation/add_propagation_id_dialog.mas mason/search/stocks.mas
-#: mason/search/vectors.mas mason/tools/label_designer/design_label.mas
-#: mason/tools/label_designer/label_designer_modals.mas
-#: mason/tools/sequence_metadata/query_sequence_metadata.mas
-#: mason/tools/vectorviewer.mas
-msgid "Add"
 msgstr ""
 
 #: mason/breeders_toolbox/cross/seedlots_from_crossingtrial.mas
@@ -13290,13 +13358,15 @@ msgstr ""
 #: mason/breeders_toolbox/manage_upload.mas
 #: mason/breeders_toolbox/program/program_project_section.mas
 #: mason/breeders_toolbox/tissue_samples/genotyping_trials.mas
-#: mason/site/toolbar/manage.mas mason/site/toolbar/search_menu.mas
+#: mason/search/autohandler mason/site/toolbar/manage.mas
+#: mason/site/toolbar/search_menu.mas
 msgid "Genotyping Plates"
 msgstr ""
 
 #: mason/breeders_toolbox/folder/folder.mas
 #: mason/breeders_toolbox/genotyping_data_project/manage_genotyping_projects.mas
-#: mason/site/toolbar/manage.mas mason/site/toolbar/search_menu.mas
+#: mason/search/autohandler mason/site/toolbar/manage.mas
+#: mason/site/toolbar/search_menu.mas
 msgid "Genotyping Projects"
 msgstr ""
 
@@ -14682,6 +14752,7 @@ msgstr ""
 #: mason/breeders_toolbox/genotyping_trials/detail.mas
 #: mason/help/workflow_guided/begin.mas
 #: mason/help/workflow_guided/seedlot_inventory_modal.mas
+#: mason/page/detail_page_3_col_section.mas
 msgid "Go"
 msgstr ""
 
@@ -15747,7 +15818,8 @@ msgstr ""
 
 #: mason/breeders_toolbox/home.mas mason/breeders_toolbox/manage_upload.mas
 #: mason/breeders_toolbox/program/program_project_section.mas
-#: mason/site/toolbar/manage.mas mason/site/toolbar/search_menu.mas
+#: mason/search/autohandler mason/site/toolbar/manage.mas
+#: mason/site/toolbar/search_menu.mas
 msgid "Field Trials"
 msgstr ""
 
@@ -15803,20 +15875,6 @@ msgstr ""
 
 #: mason/breeders_toolbox/home.mas
 msgid "Download phenotypic and genotypic data by trial, triat and location."
-msgstr ""
-
-#: mason/breeders_toolbox/identifier_generation/list_identifier_generation.mas
-#: mason/breeders_toolbox/location_table.mas
-#: mason/breeders_toolbox/program/program_locations.mas
-#: mason/collection/collection.mas mason/collection/collection_details.mas
-#: mason/dataset/index.mas mason/image/display_image.mas
-#: mason/itag/list_release_files.mas mason/order/catalog.mas
-#: mason/order/catalog_item_details.mas mason/search/bulk.mas
-#: mason/search/features.mas mason/stock/related_stock.mas
-#: mason/stock/trials.mas
-#: mason/tools/sequence_metadata/api_sequence_metadata.mas
-#: mason/tools/vectorviewer.mas mason/vectorviewer/vectorviewer.mas
-msgid "Name"
 msgstr ""
 
 #: mason/breeders_toolbox/identifier_generation/list_identifier_generation.mas
@@ -16291,12 +16349,6 @@ msgstr ""
 #: mason/breeders_toolbox/location_table.mas
 #: mason/breeders_toolbox/program/program_locations.mas
 msgid "Nearest NOAA Station ID"
-msgstr ""
-
-#: mason/breeders_toolbox/location_table.mas mason/dataset/index.mas
-#: mason/tools/vectorviewer.mas mason/transformation/transformation.mas
-#: mason/wiki/view.mas
-msgid "Edit"
 msgstr ""
 
 #: mason/breeders_toolbox/manage_accessions.mas
@@ -18264,10 +18316,11 @@ msgstr ""
 msgid "Owner"
 msgstr ""
 
-#: mason/breeders_toolbox/manage_images.mas
+#: mason/breeders_toolbox/manage_images.mas mason/breeders_toolbox/trial.mas
 #: mason/breeders_toolbox/upload_images.mas mason/organism/view_organism.mas
-#: mason/search/quick_search.mas mason/site/toolbar/manage.mas
-#: mason/site/toolbar/search_menu.mas
+#: mason/search/autohandler mason/search/quick_search.mas
+#: mason/site/toolbar/manage.mas mason/site/toolbar/search_menu.mas
+#: mason/stock/index.mas
 msgid "Images"
 msgstr ""
 
@@ -19996,6 +20049,7 @@ msgid "An error occurred trying the create the layout."
 msgstr ""
 
 #: mason/breeders_toolbox/sampling_trials/detail.mas
+#: mason/breeders_toolbox/trial.mas
 msgid "Download Layout"
 msgstr ""
 
@@ -20069,7 +20123,7 @@ msgid "Transactions Table"
 msgstr ""
 
 #: mason/breeders_toolbox/seedlot_details.mas
-#: mason/breeders_toolbox/seedlots.mas
+#: mason/breeders_toolbox/seedlots.mas mason/breeders_toolbox/trial.mas
 #: mason/breeders_toolbox/trial/trial_create_dialogs.mas
 #: mason/order/catalog.mas mason/tools/motifs_finder/index.mas
 #: mason/tracking_activities/activity_info_details.mas
@@ -21071,7 +21125,41 @@ msgid "Sampling Facility"
 msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
+#, perl-brace-format
+msgid "Trial detail for {trial}"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+#: mason/breeders_toolbox/trial/edit_trial_details_dialog.mas
+msgid "Edit Trial Details"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Trial Details"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Trial Status"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
 msgid "View progress of this trial."
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid ""
+"Generate barcode labels for plots or plants or family names in this trial."
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid ""
+"Generate barcode labels for plots or plants or cross unique ids in this "
+"trial."
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid ""
+"Generate barcode labels for plots or plants or accessions in this trial."
 msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
@@ -21153,8 +21241,70 @@ msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
 msgid ""
+"View and edit the spatial layout of the experiment. Also view a heatmap for "
+"phenotyped traits."
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Delete Spatial Layout"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Download Spatial Layout"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Edit Field Layout"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Edit Geo Field Layout"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "This experiment has spatial layout info uploaded!"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Upload Spatial Layout"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "This experiment does not have spatial layout info!"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Add Treatment"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Update Experimental Design Type"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Upload GPS Coordinates"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Upload Seedlots Planted In Trial"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Field Layout Tools and Phenotype Heatmap"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Experimental Design"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid ""
 "View and add experimental design information. Add plant entries and tissue "
 "sample entries."
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Compute New Phenotypes"
 msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
@@ -21163,7 +21313,15 @@ msgid ""
 msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
+msgid "Phenotype Raw Data"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
 msgid "View phenotyping raw data."
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Repetitive Measurements"
 msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
@@ -21171,13 +21329,33 @@ msgid "View a plot by repetitive measurements level"
 msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
+msgid "Download Trial Data"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Phenotype Summary Statistics"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
 msgid "View and download uploaded phenotype data."
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Analysis Tools"
 msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
 msgid ""
 "Run correlation, anova, population structure (PCA), or clustering. Also "
 "access HIDAP, if enabled on this site."
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "NIRS Data"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Upload NIRS"
 msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
@@ -21190,6 +21368,10 @@ msgid ""
 "additional files for this trial."
 msgstr ""
 
+#: mason/breeders_toolbox/trial.mas mason/stock/index.mas
+msgid "Upload Data Files"
+msgstr ""
+
 #: mason/breeders_toolbox/trial.mas
 msgid ""
 "View rainfall, temperature, light intensity and other weather data for this "
@@ -21197,7 +21379,28 @@ msgid ""
 msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
+msgid "Weather Data"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+#: mason/breeders_toolbox/trial/trial_soil_data.mas
+msgid "Soil Data"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Upload Soil Data"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
 msgid "View and upload soil data for this trial."
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Add New Image"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Download Images"
 msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
@@ -21205,7 +21408,15 @@ msgid "View images of this trial."
 msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
+msgid "JBrowse Genome Alignments For this Experiment"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
 msgid "View JBrowse alignments for accessions in this trial."
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Experiment Linkage"
 msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
@@ -21214,14 +21425,30 @@ msgid ""
 "experiment."
 msgstr ""
 
+#: mason/breeders_toolbox/trial.mas mason/stock/index.mas
+msgid "Audit Table"
+msgstr ""
+
 #: mason/breeders_toolbox/trial.mas
 msgid "Track audit information linked to this experiment."
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Delete Experiment Data"
 msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
 msgid ""
 "Delete phenotypes, field layout, and/or the entire experiment from the "
 "database."
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Add/edit data agreement"
+msgstr ""
+
+#: mason/breeders_toolbox/trial.mas
+msgid "Data Agreement License"
 msgstr ""
 
 #: mason/breeders_toolbox/trial.mas
@@ -21982,7 +22209,7 @@ msgstr ""
 msgid "Summary of Stock Entries"
 msgstr ""
 
-#: mason/breeders_toolbox/trial/design_section.mas
+#: mason/breeders_toolbox/trial/design_section.mas mason/search/autohandler
 #: mason/site/toolbar/search_menu.mas
 msgid "Treatments"
 msgstr ""
@@ -22518,10 +22745,6 @@ msgstr ""
 
 #: mason/breeders_toolbox/trial/edit_fieldMap.mas
 msgid "An error occurred replacing stock"
-msgstr ""
-
-#: mason/breeders_toolbox/trial/edit_trial_details_dialog.mas
-msgid "Edit Trial Details"
 msgstr ""
 
 #: mason/breeders_toolbox/trial/edit_trial_details_dialog.mas
@@ -24911,10 +25134,6 @@ msgid "Type of Sampling"
 msgstr ""
 
 #: mason/breeders_toolbox/trial/trial_soil_data.mas
-msgid "Soil Data"
-msgstr ""
-
-#: mason/breeders_toolbox/trial/trial_soil_data.mas
 msgid ""
 "Are you sure you want to delete this soil data id. The deletion cannot be "
 "undone."
@@ -26622,7 +26841,7 @@ msgstr ""
 msgid "New synonym"
 msgstr ""
 
-#: mason/chado/cvterm.mas
+#: mason/chado/cvterm.mas mason/stock/index.mas
 msgid "Add Synonym"
 msgstr ""
 
@@ -33004,6 +33223,7 @@ msgid "Category"
 msgstr ""
 
 #: mason/order/catalog.mas mason/order/catalog_item_details.mas
+#: mason/stock/index.mas
 msgid "Additional Info"
 msgstr ""
 
@@ -33317,7 +33537,7 @@ msgstr ""
 msgid "Status"
 msgstr ""
 
-#: mason/order/order_details.mas mason/order/stocks.mas
+#: mason/order/order_details.mas mason/order/stocks.mas mason/stock/index.mas
 msgid "Comments"
 msgstr ""
 
@@ -33518,6 +33738,14 @@ msgstr ""
 
 #: mason/page/detail_page_2_col_section.mas
 msgid "No section specified! Main content goes here!"
+msgstr ""
+
+#: mason/page/detail_page_3_col_section.mas
+msgid "Label Designer (Recommended)"
+msgstr ""
+
+#: mason/page/detail_page_3_col_section.mas
+msgid "Legacy Barcode Generator"
 msgstr ""
 
 #: mason/page/form.mas
@@ -35495,6 +35723,27 @@ msgstr ""
 msgid "Gene annotation and families"
 msgstr ""
 
+#: mason/search/autohandler mason/site/toolbar/search_menu.mas
+msgid "Wizard"
+msgstr ""
+
+#: mason/search/autohandler
+msgid "Accessions and plots"
+msgstr ""
+
+#: mason/search/autohandler mason/site/toolbar/search_menu.mas
+msgid "Organisms"
+msgstr ""
+
+#: mason/search/autohandler mason/site/toolbar/search_menu.mas
+msgid "Progenies, Parents, Crosses"
+msgstr ""
+
+#: mason/search/autohandler mason/secretom/index.mas
+#: mason/site/toolbar/search_menu.mas
+msgid "People"
+msgstr ""
+
 #: mason/search/bulk.mas mason/site/toolbar/search_menu.mas
 msgid "Bulk Search"
 msgstr ""
@@ -35974,11 +36223,6 @@ msgstr ""
 
 #: mason/search/markers/search.mas
 msgid "Exactly"
-msgstr ""
-
-#: mason/search/markers/search.mas
-#: mason/tools/sequence_metadata/query_sequence_metadata.mas
-msgid "Contains"
 msgstr ""
 
 #: mason/search/markers/search.mas
@@ -37548,10 +37792,6 @@ msgstr ""
 msgid "Education, Training, and Outreach"
 msgstr ""
 
-#: mason/secretom/index.mas mason/site/toolbar/search_menu.mas
-msgid "People"
-msgstr ""
-
 #: mason/secretom/index.mas
 #, perl-brace-format
 msgid ""
@@ -38758,19 +38998,7 @@ msgid "Advanced"
 msgstr ""
 
 #: mason/site/toolbar/search_menu.mas
-msgid "Wizard"
-msgstr ""
-
-#: mason/site/toolbar/search_menu.mas
 msgid "Accessions and Plots"
-msgstr ""
-
-#: mason/site/toolbar/search_menu.mas
-msgid "Organisms"
-msgstr ""
-
-#: mason/site/toolbar/search_menu.mas
-msgid "Progenies, Parents, Crosses"
 msgstr ""
 
 #: mason/site/toolbar/search_menu.mas
@@ -39417,6 +39645,26 @@ msgid "Unselect all traits"
 msgstr ""
 
 #: mason/stock/index.mas
+msgid "Editor"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Modification Note"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Obsolete Note"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Download All Phenotypes"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Show QR Code"
+msgstr ""
+
+#: mason/stock/index.mas
 msgid "No accession image to display"
 msgstr ""
 
@@ -39424,8 +39672,20 @@ msgstr ""
 msgid "Released variety name"
 msgstr ""
 
+#: mason/stock/index.mas
+msgid "Back to stock search"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "New QTL population"
+msgstr ""
+
 #: mason/stock/index.mas mason/stock/new_stock.mas
 msgid "Stock details"
+msgstr ""
+
+#: mason/stock/index.mas mason/tools/genefamily/search.mas
+msgid "Members"
 msgstr ""
 
 #: mason/stock/index.mas
@@ -39433,11 +39693,27 @@ msgid "View members in this population ."
 msgstr ""
 
 #: mason/stock/index.mas
+msgid "Seedlot Info"
+msgstr ""
+
+#: mason/stock/index.mas
 msgid "View seedlot information of each member in this population ."
 msgstr ""
 
 #: mason/stock/index.mas
+msgid "Add Additional Info"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Experiment Usage"
+msgstr ""
+
+#: mason/stock/index.mas
 msgid "View experiments that this stock has been used in."
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Related Stocks"
 msgstr ""
 
 #: mason/stock/index.mas
@@ -39447,7 +39723,27 @@ msgid ""
 msgstr ""
 
 #: mason/stock/index.mas
+msgid "Direct plot phenotyping"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Traits Assayed"
+msgstr ""
+
+#: mason/stock/index.mas
 msgid "View and download phenotypic data for this stock."
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Add Family Members"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Crosses in this family"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Progenies"
 msgstr ""
 
 #: mason/stock/index.mas
@@ -39460,12 +39756,28 @@ msgid ""
 "of properties."
 msgstr ""
 
+#: mason/stock/index.mas
+msgid "Transgenic Line Details"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Upload qPCR Data"
+msgstr ""
+
 #: mason/stock/index.mas mason/transformation/transformation.mas
 msgid "View number of transgene insertions and qPCR data."
 msgstr ""
 
+#: mason/stock/index.mas
+msgid "Obsoleted Transgenic Lines"
+msgstr ""
+
 #: mason/stock/index.mas mason/transformation/transformation.mas
 msgid "View obsoleted accessions (transgenic lines) and metadata."
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Transformation and Analyses"
 msgstr ""
 
 #: mason/stock/index.mas
@@ -39475,7 +39787,31 @@ msgid ""
 msgstr ""
 
 #: mason/stock/index.mas
+msgid "Add sequencing info"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Sequencing Status"
+msgstr ""
+
+#: mason/stock/index.mas
 msgid "View and edit sequencing status info for this stock."
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Genotype Marker Data"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Add parent"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Remove parent"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Pedigree"
 msgstr ""
 
 #: mason/stock/index.mas
@@ -39497,7 +39833,15 @@ msgid "Upload any additional files for this Accession."
 msgstr ""
 
 #: mason/stock/index.mas
+msgid "Literature Annotation"
+msgstr ""
+
+#: mason/stock/index.mas
 msgid "View annotations for this stock found in literatur and ontologies."
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "JBrowse Genome Alignments"
 msgstr ""
 
 #: mason/stock/index.mas
@@ -39513,7 +39857,15 @@ msgid "Track audit information for this stock."
 msgstr ""
 
 #: mason/stock/index.mas
+msgid "Delete This Stock"
+msgstr ""
+
+#: mason/stock/index.mas
 msgid "Delete this population."
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Remove Cross members or Delete this Family"
 msgstr ""
 
 #: mason/stock/index.mas
@@ -39536,6 +39888,10 @@ msgstr ""
 
 #: mason/stock/index.mas
 msgid "Std dev"
+msgstr ""
+
+#: mason/stock/index.mas
+msgid "Hide QR Code"
 msgstr ""
 
 #: mason/stock/new_stock.mas
@@ -40613,10 +40969,6 @@ msgstr ""
 
 #: mason/tools/genefamily/search.mas
 msgid "Member Count"
-msgstr ""
-
-#: mason/tools/genefamily/search.mas
-msgid "Members"
 msgstr ""
 
 #: mason/tools/genefamily/sequence.mas
@@ -47156,6 +47508,76 @@ msgid "An error occurred. Cannot create new list right now."
 msgstr ""
 
 #: js/source/legacy/CXGN/List.js
+msgid "Create New List. Type New List Name Here"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Create New List:"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "New List"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Description For New List"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Filter Lists by Type"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Any"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Include Autocreated Lists"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Date Created"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Date Modified"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Group"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Share"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Modify Selected Lists:"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Compare Selected Lists"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Combine List Items From Selected Lists to a New List:"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid ""
+"Select 2 or more lists in the {bold}Group{end_bold} column to modify or "
+"combine them"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Copy To Your Lists"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Copy to Your Lists"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
 msgid "Item names copied"
 msgstr ""
 
@@ -47367,6 +47789,31 @@ msgstr ""
 
 #: js/source/legacy/CXGN/TableLanguage.js
 msgid "Last"
+msgstr ""
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Copy"
+msgstr ""
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Print"
+msgstr ""
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Column visibility"
+msgstr ""
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Copy to clipboard"
+msgstr ""
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Copied one row to clipboard"
+msgstr ""
+
+#: js/source/legacy/CXGN/TableLanguage.js
+#, javascript-format
+msgid "Copied %d rows to clipboard"
 msgstr ""
 
 #: js/source/legacy/CXGN/Transformation.js

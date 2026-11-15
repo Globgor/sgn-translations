@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sgn\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 15:37+0000\n"
+"POT-Creation-Date: 2026-11-15 14:24+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -554,6 +554,7 @@ msgstr ""
 
 #: js/source/legacy/CXGN/BreedersToolbox/Accessions.js
 #: js/source/legacy/CXGN/BreedersToolbox/MarkerSet.js
+#: js/source/legacy/CXGN/List.js
 msgid "Description"
 msgstr ""
 
@@ -1009,6 +1010,7 @@ msgid "Please indicate SNP alleles"
 msgstr ""
 
 #: js/source/legacy/CXGN/BreedersToolbox/MarkerSet.js
+#: js/source/legacy/CXGN/List.js
 msgid "List Name"
 msgstr ""
 
@@ -1175,6 +1177,116 @@ msgstr ""
 
 #: js/source/legacy/CXGN/List.js
 msgid "An error occurred. Cannot create new list right now."
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Create New List. Type New List Name Here"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Create New List:"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "New List"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Description For New List"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Filter Lists by Type"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Any"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Include Autocreated Lists"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Count"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Date Created"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Date Modified"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Delete"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Download"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Group"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Share"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Type"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Validate"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "View"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Make Public"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Make Private"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Modify Selected Lists:"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Compare Selected Lists"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Combine List Items From Selected Lists to a New List:"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "New List Name"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid ""
+"Select 2 or more lists in the {bold}Group{end_bold} column to modify or "
+"combine them"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Copy To Your Lists"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Owner"
+msgstr ""
+
+#: js/source/legacy/CXGN/List.js
+msgid "Copy to Your Lists"
 msgstr ""
 
 #: js/source/legacy/CXGN/List.js
@@ -1413,6 +1525,31 @@ msgstr ""
 
 #: js/source/legacy/CXGN/TableLanguage.js
 msgid "Previous"
+msgstr ""
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Copy"
+msgstr ""
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Print"
+msgstr ""
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Column visibility"
+msgstr ""
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Copy to clipboard"
+msgstr ""
+
+#: js/source/legacy/CXGN/TableLanguage.js
+msgid "Copied one row to clipboard"
+msgstr ""
+
+#: js/source/legacy/CXGN/TableLanguage.js
+#, javascript-format
+msgid "Copied %d rows to clipboard"
 msgstr ""
 
 #: js/source/legacy/CXGN/Transformation.js
